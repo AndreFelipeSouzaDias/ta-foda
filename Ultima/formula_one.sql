@@ -22,6 +22,3 @@ CREATE TABLE participantes (
  
  CONSTRAINT pk_campeonato PRIMARY KEY (id)
 );
-
--- Para uma tabela participantes já existente:
--- ALTER TABLE participantes ADD COLUMN pontos INT NOT NULL DEFAULT 0;
